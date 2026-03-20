@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="scanner_output">Scanner output</string>
+    <string name="scanner_output_summary">Choose how scanned barcodes are processed</string>
+    <string name="scanner_output_text">Plain text</string>
+    <string name="scanner_output_text_enter">Text followed by Enter</string>
+    <string name="scanner_rules">Scanner rules</string>
+    <string name="scanner_rules_summary">Set output format for specific apps</string>
+    <string name="rule_for_app">Rules for %1$s (%2$s)</string>
+</resources>

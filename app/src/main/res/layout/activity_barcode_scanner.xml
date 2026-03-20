@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- กล้อง fullscreen -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/preview_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- กรอบสแกน overlay -->
+    <helium314.keyboard.latin.suggestions.ScannerFrameView
+        android:id="@+id/scanner_frame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- ข้อความแนะนำ บนกรอบ -->
+    <TextView
+        android:id="@+id/tv_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="วางบาร์โค้ดภายในกรอบเพื่อสแกน"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:shadowColor="#000000"
+        android:shadowRadius="3.0"
+        android:paddingHorizontal="24dp" />
+
+    <!-- ส่วนควบคุมด้านล่าง (Bottom Controls) -->
+<!--    <RelativeLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_gravity="bottom"-->
+<!--        android:paddingBottom="90dp"-->
+<!--        android:paddingHorizontal="85dp">-->
+
+<!--        <ImageButton-->
+<!--            android:id="@+id/btn_switch_camera"-->
+<!--            android:layout_width="56dp"-->
+<!--            android:layout_height="56dp"-->
+<!--            android:layout_alignParentStart="true"-->
+<!--            android:background="@drawable/btn_circle_bg"-->
+<!--            android:scaleType="centerInside"-->
+<!--            android:padding="12dp"-->
+<!--            android:clickable="true"-->
+<!--            android:focusable="true"-->
+<!--            android:contentDescription="Switch Camera" />-->
+
+<!--        <ImageButton-->
+<!--            android:id="@+id/btn_flash"-->
+<!--            android:layout_width="56dp"-->
+<!--            android:layout_height="56dp"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            android:background="@drawable/btn_circle_bg"-->
+<!--            android:scaleType="centerInside"-->
+<!--            android:padding="12dp"-->
+<!--            android:clickable="true"-->
+<!--            android:focusable="true"-->
+<!--            android:contentDescription="Flash" />-->
+
+<!--    </RelativeLayout>-->
+
+    <!-- ส่วนควบคุมด้านล่าง (Bottom Controls) ปรับปรุงใหม่ให้เข้าใกล้กันมากขึ้น -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingBottom="90dp">
+
+        <ImageButton
+            android:id="@+id/btn_switch_camera"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginEnd="100dp"
+            android:background="@drawable/btn_circle_bg"
+            android:scaleType="centerInside"
+            android:padding="12dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Switch Camera" />
+
+        <ImageButton
+            android:id="@+id/btn_flash"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="100dp"
+        android:background="@drawable/btn_circle_bg"
+        android:scaleType="centerInside"
+        android:padding="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Flash" />
+
+    </LinearLayout>
+
+</FrameLayout>

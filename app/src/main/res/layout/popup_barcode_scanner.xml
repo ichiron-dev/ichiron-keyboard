@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- Camera preview fullscreen -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/popup_preview_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Dark overlay + scan frame + corner brackets + animated scan line -->
+    <helium314.keyboard.latin.scanner.ScannerFrameView
+        android:id="@+id/popup_scanner_frame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Hint text at the top -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="วางบาร์โค้ดภายในสี่เหลี่ยมผืนผ้าที่ช่องมองภาพเพื่อสแกน"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:shadowColor="#000000"
+        android:shadowRadius="3.0"
+        android:paddingHorizontal="24dp" />
+
+    <!-- Close button (top-right) -->
+    <ImageButton
+        android:id="@+id/popup_btn_close"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:background="@drawable/btn_circle_bg"
+        android:scaleType="centerInside"
+        android:padding="12dp"
+        android:contentDescription="Close" />
+
+    <!-- Bottom controls: Switch Camera (left) + Flash (right) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingBottom="72dp">
+
+        <ImageButton
+            android:id="@+id/popup_btn_switch_camera"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginEnd="80dp"
+            android:background="@drawable/btn_circle_bg"
+            android:scaleType="centerInside"
+            android:padding="12dp"
+            android:contentDescription="Switch Camera" />
+
+        <ImageButton
+            android:id="@+id/popup_btn_flash"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="80dp"
+            android:background="@drawable/btn_circle_bg"
+            android:scaleType="centerInside"
+            android:padding="12dp"
+            android:contentDescription="Flash" />
+
+    </LinearLayout>
+
+</FrameLayout>
